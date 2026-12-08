@@ -5,7 +5,7 @@ plugins {
 android {
     namespace = "io.github.arghadwip23.tracker"
     compileSdk {
-        version = release(36) {
+        version = release(37) {
             minorApiLevel = 1
         }
     }
