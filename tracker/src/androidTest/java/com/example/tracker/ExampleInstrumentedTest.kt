@@ -1,4 +1,4 @@
-package com.example.tracker
+package io.github.arghadwip23.tracker
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -19,6 +19,6 @@ class ExampleInstrumentedTest {
     fun useAppContext() {
         // Context of the app under test.
         val appContext = InstrumentationRegistry.getInstrumentation().targetContext
-        assertEquals("com.example.tracker.test", appContext.packageName)
+        assertEquals("io.github.arghadwip23.tracker.test", appContext.packageName)
     }
 }

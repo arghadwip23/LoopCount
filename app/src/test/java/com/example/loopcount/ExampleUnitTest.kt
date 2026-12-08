@@ -1,4 +1,4 @@
-package com.example.loopcount
+package io.github.arghadwip23.loopcount
 
 import org.junit.Test
 

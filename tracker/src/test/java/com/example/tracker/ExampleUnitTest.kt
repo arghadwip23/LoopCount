@@ -1,4 +1,4 @@
-package com.example.tracker
+package io.github.arghadwip23.tracker
 
 import org.junit.Test
 

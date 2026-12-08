@@ -1,4 +1,4 @@
-package com.example.tracker
+package io.github.arghadwip23.tracker
 import android.accessibilityservice.AccessibilityService
 import android.os.Handler
 import android.os.Looper
@@ -14,13 +14,13 @@ class LoggerService : AccessibilityService() {
     private val countedIndexes = mutableSetOf<Int>()
     private var currentIndex = -1
     private var lastEventTime = 0L
-    private var count = 0
+    private val store by lazy { CountStore(this) }
 
     // Runs only if you stay on a reel for 2 seconds
     private val countReel = Runnable {
         if (countedIndexes.add(currentIndex)) {
-            count++
-            Log.d("ReelLog", "COUNT = $count (index $currentIndex)")
+            store.addOne()
+            Log.d("ReelLog", "COUNT = ${store.today()} (index $currentIndex)")
         }
     }
 

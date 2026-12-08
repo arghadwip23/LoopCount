@@ -1,4 +1,4 @@
-package com.example.loopcount.ui.theme
+package io.github.arghadwip23.loopcount.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

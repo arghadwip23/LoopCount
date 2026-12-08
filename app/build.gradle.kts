@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.loopcount"
+    namespace = "io.github.arghadwip23.loopcount"
     compileSdk {
         version = release(37) {
             minorApiLevel = 1
@@ -12,7 +12,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.loopcount"
+        applicationId = "io.github.arghadwip23.loopcount"
         minSdk = 26
         targetSdk = 36
         versionCode = 1
